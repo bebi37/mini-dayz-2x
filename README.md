@@ -1,23 +1,23 @@
 # ☣️ Mini DAYZ 2X
 
-**Open Beta v0.1.6 — available for Windows, Android, and iOS.**
+**Open Beta v0.2.75 — available for Windows and Android.**
 
 Mini DAYZ 2X is an unofficial, fan-made reimagining of Mini DAYZ 2 with expanded gameplay, equipment, and survival systems. The project is in beta: expect unfinished features and bugs.
 
 **[Official website](https://bebi37.github.io/mini-dayz-2x/)** · **[All releases](https://github.com/bebi37/mini-dayz-2x/releases)** · **[Trailer](https://bebi37.github.io/mini-dayz-2x/#trailer)** · **[Discord community](https://discord.gg/rcBnFdfzRc)**
 
-## 📥 Download v0.1.6
+## 📥 Download v0.2.75
 
 | Platform | Which build? | Direct download |
 | --- | --- | --- |
-| **Windows PC** | Windows ZIP | [Download Windows](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.1.6_OP_beta/MDZ2X_OMW.zip) |
-| **Android — ARM64** | **64-bit** ARM devices | [Download Android ARM64 APK](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.1.6_OP_beta/MiniDayZ2X_ARM64.apk) |
-| **Android — ARMv7** | **32-bit** ARM devices | [Download Android ARMv7 APK](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.1.6_OP_beta/MiniDayZ2X_ARMv7.apk) |
-| **iOS** | IPA for sideloading | [Download iOS IPA](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.1.6_OP_beta/MiniDAYZ2X.ipa) |
+| **Windows PC** | Windows ZIP | [Download Windows](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.2.75_beta/MDZ2X_II.zip) |
+| **Android — ARM64** | **64-bit** ARM devices | [Download Android ARM64 APK](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.2.75_beta/MiniDayZ2X_ARM64.apk) |
+| **Android — ARMv7** | **32-bit** ARM devices | [Download Android ARMv7 APK](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.2.75_beta/MiniDayZ2X_ARMv7.apk) |
+| **iOS** (older, v0.1.6) | IPA for sideloading | [Download iOS IPA](https://github.com/bebi37/mini-dayz-2x/releases/download/v0.1.6_OP_beta/MiniDAYZ2X.ipa) |
 
 **Not sure which Android build to use?** Check your device's CPU/ABI architecture. Choose **ARM64** for compatible 64-bit Android devices; choose **ARMv7** for compatible 32-bit Android devices. Android version alone does not determine whether a device is 32-bit or 64-bit.
 
-Both Android APKs and the iOS IPA are part of the same v0.1.6 release. Device OS and hardware compatibility may vary.
+The Windows ZIP and both Android APKs are v0.2.75. The iOS IPA is still the older v0.1.6. Device OS and hardware compatibility may vary.
 
 ### Install
 
@@ -37,7 +37,20 @@ Both Android APKs and the iOS IPA are part of the same v0.1.6 release. Device OS
 
 **Before uninstalling or reinstalling:** Use the game's **save export** feature to back up your progress, then keep the exported backup somewhere safe. You can restore it through **save import**.
 
-## 🔥 What's new in v0.1.6
+## 🔥 What's new in v0.2.75
+
+- 🧍 **72 new survivors**, smarter bandits and UN squads, and the **Hazmat Behemoth** boss.
+- 🌊 **Ocean and islands** with diving and wrecks, **two oil rigs** and a **cargo ship**.
+- 🏠 **Real second floors** and indoor interiors, **horses**, cows and fishing.
+- 🔫 **New weapons and gear:** SCAR-H, SCAR-L, AK-74, the Axx, polearms, new armour.
+- 🚗 **Vehicles:** expedition RV, helicopter, offshore boat, field gun and machine-gun nest.
+- 🖥️ **New menu**, optional V2 graphics, and a first-raid tutorial.
+- 🔊 **About a thousand new sounds.**
+- ⚡ **Performance work and many fixes.**
+
+See the [v0.2.75 release](https://github.com/bebi37/mini-dayz-2x/releases/tag/v0.2.75_beta) for the full notes. **This is still a beta.**
+
+## Previous release — v0.1.6
 
 - 🌍 **Open World Mode w/ Co-op** — Explore a larger world, survive together, loot, fight, and play beyond traditional raids.
 - 🗺️ **New Raid Map — The Terminus** — *"The last stronghold to the island escape. Whoever built the helicopter here was not finished."*
